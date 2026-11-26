@@ -1,0 +1,27 @@
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+media
+
+# Environments & Virtual Envs
+.env
+.venv/
+venv/
+ENV/
+env/
+*.py[cod]
+*.sqlite3
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Static files
+staticfiles/
+
+# Interview Guide
+PROJECT_MASTER_GUIDE_FOR_INTERVIEWS.md
+AURION_VOICE_AI_MASTER_GUIDE.md
